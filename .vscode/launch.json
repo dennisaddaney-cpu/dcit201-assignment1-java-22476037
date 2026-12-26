@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "NotificationTest",
+            "request": "launch",
+            "mainClass": "NotificationTest",
+            "projectName": "dcit201-assignment1-java-22476037_b2b2e907"
+        },
+        {
+            "type": "java",
             "name": "PayrollTest",
             "request": "launch",
             "mainClass": "PayrollTest",
